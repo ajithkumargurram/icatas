@@ -7,13 +7,13 @@ document.addEventListener('DOMContentLoaded', () => {
     <header class="sticky-top">
       <nav class="navbar navbar-expand-lg navbar-dark navbar-glass py-2">
         <div class="container-fluid px-3 px-md-4">
-          <a href="index.html" class="navbar-brand d-flex align-items-center me-3">
-            <img src="./images/sse-logo-D5ZBduKC.svg" height="55" alt="SSE Logo" style="max-height: 55px;" />
-            <span class="ms-2 me-3 text-white fs-4 fw-bold">
+          <a href="index.html" class="navbar-brand brand-group d-flex align-items-center me-2">
+            <img src="./images/sse-logo-D5ZBduKC.svg" alt="SSE Logo" class="brand-logo-main" />
+            <span class="brand-title text-white fw-bold">
               3rd ICATAS <span style="color: var(--color-gold);">2026</span>
             </span>
-            <img src="./images/LEO.png" height="48" alt="Leosphere Logo" class="bg-white p-1 rounded-2 shadow-sm" style="max-height: 48px; object-fit: contain;" />
-            <img src="./images/upm.jpeg" height="48" alt="UPM Logo" class="bg-white p-1 rounded-2 shadow-sm ms-2" style="max-height: 48px; object-fit: contain;" />
+            <img src="./images/LEO.png" alt="Leosphere Logo" class="brand-logo-partner bg-white rounded-2 shadow-sm" />
+            <img src="./images/upm.jpeg" alt="UPM Logo" class="brand-logo-partner bg-white rounded-2 shadow-sm" />
           </a>
 
           <button

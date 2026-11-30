@@ -14,6 +14,38 @@
     />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
     <link rel="stylesheet" href="./VidyaNikethan.css" />
+    <style>
+      .team-section { margin-bottom: 3.5rem; }
+      .team-heading { text-align: center; margin-bottom: 1.75rem; }
+      .team-eyebrow { display: inline-block; font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--color-emerald-dark); margin-bottom: .35rem; }
+      .team-heading h2 { font-size: 1.65rem; font-weight: 800; color: var(--color-text-dark); margin-bottom: .6rem; }
+      .team-heading .rule { width: 56px; height: 3px; border-radius: 3px; background: var(--color-gold); margin: 0 auto; }
+      .person-card { display: flex; align-items: flex-start; gap: 1rem; height: 100%; padding: 1.25rem 1.35rem; background: #fff; border: 1px solid rgba(15,23,42,.08); border-radius: 14px; box-shadow: var(--shadow-subtle); text-align: left; transition: transform .2s ease, box-shadow .2s ease; }
+      .person-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-float); }
+      .person-card.featured { border-top: 4px solid var(--color-gold); padding: 1.6rem 1.6rem; }
+      .avatar { flex: 0 0 auto; width: 52px; height: 52px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: var(--font-heading); font-weight: 800; font-size: 1.05rem; color: var(--color-gold); background: var(--color-navy); letter-spacing: .02em; }
+      .featured .avatar { width: 64px; height: 64px; font-size: 1.25rem; }
+      .person-role { display: inline-block; font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--color-emerald-dark); background: rgba(16,185,129,.1); border-radius: 999px; padding: .2rem .65rem; margin-bottom: .45rem; }
+      .featured .person-role { color: #92400e; background: var(--color-gold-light); }
+      .person-name { font-size: 1.05rem; font-weight: 700; color: var(--color-text-dark); margin: 0 0 .25rem; line-height: 1.35; }
+      .featured .person-name { font-size: 1.2rem; }
+      .person-desc { font-size: .9rem; color: var(--color-text-muted); margin: 0; line-height: 1.5; }
+      .board-panel { background: #fff; border: 1px solid rgba(15,23,42,.08); border-radius: 18px; box-shadow: var(--shadow-subtle); overflow: hidden; margin-bottom: 2rem; }
+      .board-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding: 1.1rem 1.5rem; background: var(--color-navy); color: #fff; }
+      .board-head h3 { font-size: 1.2rem; font-weight: 700; margin: 0; color: #fff; }
+      .board-head h3 i { color: var(--color-gold); margin-right: .5rem; }
+      .board-count { font-size: .8rem; font-weight: 600; color: var(--color-navy); background: var(--color-gold); border-radius: 999px; padding: .25rem .75rem; }
+      .board-body { padding: 1.5rem; }
+      .member { display: flex; gap: .85rem; height: 100%; padding: .9rem 1rem; border: 1px solid rgba(15,23,42,.07); border-left: 3px solid var(--color-emerald); border-radius: 10px; background: var(--color-bg-light); text-align: left; }
+      .member-no { flex: 0 0 auto; width: 28px; height: 28px; border-radius: 50%; background: #fff; border: 1px solid rgba(15,23,42,.12); font-size: .75rem; font-weight: 700; color: var(--color-navy); display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+      .member-name { font-size: .95rem; font-weight: 700; color: var(--color-text-dark); margin: 0 0 .15rem; line-height: 1.35; }
+      .member-aff { font-size: .84rem; color: var(--color-text-muted); margin: 0; line-height: 1.45; }
+      @media (max-width: 575.98px) {
+        .person-card, .person-card.featured { padding: 1.1rem; }
+        .board-body { padding: 1rem; }
+        .team-heading h2 { font-size: 1.4rem; }
+      }
+    </style>
   </head>
   <body>
     <!-- Global Header Navbar Container -->
@@ -30,655 +62,668 @@
     <!-- Main Team Content (as per ICATAS 2026 brochure) -->
     <section class="py-5">
       <div class="container">
-        <!-- Chief Patron & Chief Adviser -->
-        <div class="row gy-4 justify-content-center mb-5">
+        <div class="team-section">
+          <div class="team-heading">
+            <span class="team-eyebrow">Leadership</span>
+            <h2>Chief Patron &amp; Chief Adviser</h2>
+            <div class="rule"></div>
+          </div>
+          <div class="row g-4 justify-content-center">
           <div class="col-md-6 col-lg-5">
-            <div class="card card-modern p-4 h-100 card-accent-gold text-center shadow-lg">
-              <div class="rounded-circle text-white d-flex align-items-center justify-content-center mx-auto mb-3 shadow-sm" style="width: 60px; height: 60px; background-color: var(--color-gold);">
-                <i class="bi bi-award-fill fs-3"></i>
+            <div class="person-card featured">
+              <div class="avatar" aria-hidden="true">TG</div>
+              <div>
+                <span class="person-role">Chief Patron</span>
+                <h3 class="person-name">Univ. Prof. Dr. Thomas Grechenig</h3>
+                <p class="person-desc">Founder of RISE, Austria; Chairman Academics, SGI, Puttaparthi</p>
               </div>
-              <span class="badge bg-warning text-dark px-3 py-2 fs-6 mb-2 d-inline-block" style="width: fit-content; margin: 0 auto;">Chief Patron</span>
-              <h4 class="fw-bold text-dark mb-1">Univ. Prof. Dr. Thomas Grechenig</h4>
-              <p class="text-warning fw-bold small mb-0">Founder of RISE, Austria; Chairman Academics, SGI, Puttaparthi</p>
             </div>
           </div>
           <div class="col-md-6 col-lg-5">
-            <div class="card card-modern p-4 h-100 card-accent-emerald text-center shadow-lg">
-              <div class="rounded-circle text-white d-flex align-items-center justify-content-center mx-auto mb-3 shadow-sm" style="width: 60px; height: 60px; background-color: var(--color-emerald);">
-                <i class="bi bi-compass-fill fs-3"></i>
-              </div>
-              <span class="badge bg-success text-white px-3 py-2 fs-6 mb-2 d-inline-block" style="width: fit-content; margin: 0 auto;">Chief Adviser</span>
-              <h4 class="fw-bold text-dark mb-1">Dr. Karl Pinter</h4>
-              <p class="text-success fw-bold small mb-0">Head of Operations, Research Institute for Industrial Software (INSO), Austria</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="mb-5">
-          <div class="text-center mb-4">
-            <span class="badge bg-success text-white px-3 py-2 fs-6 mb-1">Institutional Leadership</span>
-            <h4 class="fw-bold text-dark">Patrons</h4>
-          </div>
-          <div class="row gy-4 justify-content-center">
-            <div class="col-md-6 col-lg-5">
-              <div class="card card-modern p-4 h-100 card-accent-emerald text-center">
-                <div class="rounded-circle text-dark d-flex align-items-center justify-content-center mx-auto mb-3 shadow-sm" style="width: 50px; height: 50px; background-color: var(--color-gold-light);">
-                  <i class="bi bi-person-fill-check text-dark fs-4"></i>
-                </div>
-                <h5 class="fw-bold text-dark mb-1">Mr. B. Vijay Reddy</h5>
-                <p class="text-success fw-bold small mb-0">Chairman, Sanskrithi Group of Institutions, Puttaparthi</p>
-              </div>
-            </div>
-            <div class="col-md-6 col-lg-5">
-              <div class="card card-modern p-4 h-100 card-accent-emerald text-center">
-                <div class="rounded-circle text-dark d-flex align-items-center justify-content-center mx-auto mb-3 shadow-sm" style="width: 50px; height: 50px; background-color: var(--color-gold-light);">
-                  <i class="bi bi-building-check text-dark fs-4"></i>
-                </div>
-                <h5 class="fw-bold text-dark mb-1">Mr. B. Ashok Reddy</h5>
-                <p class="text-success fw-bold small mb-0">Director, Sanskrithi Group of Institutions, Puttaparthi</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="mb-5">
-          <div class="text-center mb-4">
-            <span class="badge bg-warning text-dark px-3 py-2 fs-6 mb-1">Conference Management</span>
-            <h4 class="fw-bold text-dark">Convener</h4>
-          </div>
-          <div class="row gy-4 justify-content-center">
-            <div class="col-md-6 col-lg-5">
-              <div class="card card-modern p-4 h-100 card-accent-gold text-center">
-                <div class="rounded-circle text-dark d-flex align-items-center justify-content-center mx-auto mb-3 shadow-sm" style="width: 50px; height: 50px; background-color: var(--color-gold-light);">
-                  <i class="bi bi-mortarboard-fill text-dark fs-4"></i>
-                </div>
-                <h5 class="fw-bold text-dark mb-1">Dr. S. Hemachandra</h5>
-                <p class="text-warning fw-bold small mb-0">Principal, Sanskrithi School of Engineering, Puttaparthi</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="mb-5">
-          <div class="text-center mb-4">
-            <span class="badge bg-warning text-dark px-3 py-2 fs-6 mb-1">Conference Management</span>
-            <h4 class="fw-bold text-dark">Co-Conveners</h4>
-          </div>
-          <div class="row gy-4 justify-content-center">
-            <div class="col-md-4">
-              <div class="card card-modern p-4 h-100 card-accent-gold text-center">
-                <div class="rounded-circle text-dark d-flex align-items-center justify-content-center mx-auto mb-3 shadow-sm" style="width: 50px; height: 50px; background-color: var(--color-gold-light);">
-                  <i class="bi bi-person-badge-fill text-dark fs-4"></i>
-                </div>
-                <h5 class="fw-bold text-dark mb-1">Dr. S. Hari Krishnan</h5>
-                <p class="text-warning fw-bold small mb-0">Vice Principal</p>
-              </div>
-            </div>
-            <div class="col-md-4">
-              <div class="card card-modern p-4 h-100 card-accent-gold text-center">
-                <div class="rounded-circle text-dark d-flex align-items-center justify-content-center mx-auto mb-3 shadow-sm" style="width: 50px; height: 50px; background-color: var(--color-gold-light);">
-                  <i class="bi bi-diagram-3-fill text-dark fs-4"></i>
-                </div>
-                <h5 class="fw-bold text-dark mb-1">Prof. D. Nagaraju</h5>
-                <p class="text-warning fw-bold small mb-0">Dean Academics &amp; HOD – ECE</p>
-              </div>
-            </div>
-            <div class="col-md-4">
-              <div class="card card-modern p-4 h-100 card-accent-gold text-center">
-                <div class="rounded-circle text-dark d-flex align-items-center justify-content-center mx-auto mb-3 shadow-sm" style="width: 50px; height: 50px; background-color: var(--color-gold-light);">
-                  <i class="bi bi-briefcase-fill text-dark fs-4"></i>
-                </div>
-                <h5 class="fw-bold text-dark mb-1">Prof. R. Nagaraju</h5>
-                <p class="text-warning fw-bold small mb-0">Director, CDC, SGI</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Organizing Committee -->
-        <div class="card card-modern p-4 p-md-5 mb-5 card-accent-emerald">
-          <div class="text-center mb-4">
-            <span class="badge bg-success text-white px-3 py-2 fs-6 mb-1">Department Heads</span>
-            <h4 class="fw-bold text-dark mb-0">Organizing Committee</h4>
-          </div>
-          <div class="row gy-3 justify-content-center">
-            <div class="col-md-4 col-sm-6">
-              <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center">
-                <div class="rounded-circle bg-success text-white p-2 me-3 flex-shrink-0"><i class="bi bi-cpu-fill fs-5"></i></div>
-                <div>
-                  <h6 class="fw-bold text-dark mb-0">Dr. K. Vinod Kumar</h6>
-                  <p class="text-success fw-semibold small mb-0">HOD – CSE</p>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-4 col-sm-6">
-              <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center">
-                <div class="rounded-circle bg-warning text-dark p-2 me-3 flex-shrink-0"><i class="bi bi-lightning-charge-fill fs-5"></i></div>
-                <div>
-                  <h6 class="fw-bold text-dark mb-0">Dr. Narisetti Srinivasa Rao</h6>
-                  <p class="text-warning fw-semibold small mb-0">HOD – EEE</p>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-4 col-sm-6">
-              <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center">
-                <div class="rounded-circle bg-primary text-white p-2 me-3 flex-shrink-0"><i class="bi bi-gear-wide-connected fs-5"></i></div>
-                <div>
-                  <h6 class="fw-bold text-dark mb-0">Dr. C. Anil Kumar Reddy</h6>
-                  <p class="text-primary fw-semibold small mb-0">HOD – MECH</p>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-4 col-sm-6">
-              <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center">
-                <div class="rounded-circle bg-info text-white p-2 me-3 flex-shrink-0"><i class="bi bi-journal-bookmark-fill fs-5"></i></div>
-                <div>
-                  <h6 class="fw-bold text-dark mb-0">Dr. B. Sambasivaiah</h6>
-                  <p class="text-info fw-semibold small mb-0">HOD – H&amp;S</p>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-4 col-sm-6">
-              <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center">
-                <div class="rounded-circle bg-danger text-white p-2 me-3 flex-shrink-0"><i class="bi bi-building-fill fs-5"></i></div>
-                <div>
-                  <h6 class="fw-bold text-dark mb-0">Dr. J. Surya Prakash Reddy</h6>
-                  <p class="text-danger fw-semibold small mb-0">HOD – CIVIL</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Advisory Board -->
-        <div class="mb-5">
-          <div class="text-center mb-4">
-            <span class="badge bg-primary text-white px-3 py-2 fs-6 mb-2">Global & National Technical Visionaries</span>
-            <h2 class="fw-bold text-dark mb-1">Advisory Board</h2>
-            <p class="text-muted">Distinguished Academic & Industry Leaders Guiding 3rd ICATAS 2026</p>
-          </div>
-          <div class="card card-modern p-4 p-md-5 mb-4 card-accent-navy bg-white shadow-sm">
-            <div class="d-flex align-items-center mb-4 border-bottom pb-3">
-              <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center me-3 shadow-sm" style="width: 48px; height: 48px;">
-                <i class="bi bi-globe2 fs-4"></i>
-              </div>
+            <div class="person-card featured">
+              <div class="avatar" aria-hidden="true">KP</div>
               <div>
-                <h4 class="fw-bold text-dark mb-0">International Members</h4>
-                <p class="text-primary small mb-0">25 Distinguished Global Researchers & Professors</p>
-              </div>
-            </div>
-            <div class="row gy-3">
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-fill-gear fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Joy Iong-Zong Chen, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Da-Yeh University, Taiwan</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-workspace fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. Alex Khang</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Portfolio Manager of Emerging Technology Research Programs at GRITEx (Industry Expert, AI and Data Science Author &amp; Editor), Ho Chi Minh City, Vietnam</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-badge-fill fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Vinayakumar Ravi, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Prince Mohammad Bin Fahd University, Khobar, Saudi Arabia</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-mortarboard-fill fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Pinkovetskaia Iuliia, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Ulyanovsk State University, Russia</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-fill-check fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Lebedev Anton, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>N. P. Ogarev Mordovia State University, Russia</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-cpu-fill fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Bolshakov Alexander, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Peter the Great St. Petersburg Polytechnic University, Russia</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-fill-gear fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Veshneva Irina, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Saratov State University, Russia</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-workspace fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Skorobogatchenko Dmitry, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Volgograd State Technical University, Russia</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-badge-fill fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Kizim Alexey, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Volgograd State Technical University, Russia</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-mortarboard-fill fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Kravets Alla, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Volgograd State Technical University, Russia</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-fill-check fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Korobkin Dmitriy, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Volgograd State Technical University, Russia</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-cpu-fill fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Fomenkov Sergey, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Volgograd State Technical University, Russia</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-fill-gear fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Krishna Vedula</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Executive Director, Indo Universal Collaboration for Engineering Education (IUCEE); Dean Emeritus, University of Massachusetts Lowell</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-workspace fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Marjan Kuchaki Rafsanjan</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Shahid Bahonar University of Kerman, Kerman, Iran</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-badge-fill fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Siddharth S, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>University of Essex, UK</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-mortarboard-fill fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Ashok R. Patel</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>University of Massachusetts, USA</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-fill-check fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. M. S. Mekala</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Yeungnam University, Gyeongsan, Korea</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-cpu-fill fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. T. V. Ramana</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Federal Technical &amp; Vocational Education and Training Institute (TVET), Addis Ababa 1000, Ethiopia</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-fill-gear fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. Srinivas Nowduri</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Professor of CSI, Pueblo, Colorado, United States of America</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-workspace fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. M. Madhusudhana Subramanyam</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>King Khalid University, Kingdom of Saudi Arabia</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-badge-fill fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. Siva Ram Rajeyyagari</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Dean, IT &amp; E-Learning, Shaqra University, Shaqra</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-mortarboard-fill fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. Farook Hussain</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>University of Technology Sydney, Australia</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-fill-check fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Shiva Kaleru</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Juniper Networks, USA</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-cpu-fill fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Indra Riyanto, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Universitas Budi Luhur, Indonesia</p>
-                  </div>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-primary">
-                  <div class="rounded-circle bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-fill-gear fs-4"></i></div>
-                  <div>
-                    <h6 class="fw-bold text-dark mb-1">Nazori AZ, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-primary me-1"></i>Universitas Budi Luhur, Indonesia</p>
-                  </div>
-                </div>
+                <span class="person-role">Chief Adviser</span>
+                <h3 class="person-name">Dr. Karl Pinter</h3>
+                <p class="person-desc">Head of Operations, Research Institute for Industrial Software (INSO), Austria</p>
               </div>
             </div>
           </div>
-          <div class="card card-modern p-4 p-md-5 mb-4 card-accent-emerald bg-white shadow-sm">
-            <div class="d-flex align-items-center mb-4 border-bottom pb-3">
-              <div class="rounded-circle bg-success text-white d-flex align-items-center justify-content-center me-3 shadow-sm" style="width: 48px; height: 48px;">
-                <i class="bi bi-building-fill-check fs-4"></i>
-              </div>
+          </div>
+        </div>
+
+        <div class="team-section">
+          <div class="team-heading">
+            <span class="team-eyebrow">Institutional Leadership</span>
+            <h2>Patrons</h2>
+            <div class="rule"></div>
+          </div>
+          <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-5">
+            <div class="person-card">
+              <div class="avatar" aria-hidden="true">BR</div>
               <div>
-                <h4 class="fw-bold text-dark mb-0">National Members</h4>
-                <p class="text-success small mb-0">26 Eminent Professors from Premier Indian Institutions</p>
+                <span class="person-role">Patron</span>
+                <h3 class="person-name">Mr. B. Vijay Reddy</h3>
+                <p class="person-desc">Chairman, Sanskrithi Group of Institutions, Puttaparthi</p>
               </div>
             </div>
-            <div class="row gy-3">
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-fill-gear fs-4"></i></div>
+          </div>
+          <div class="col-md-6 col-lg-5">
+            <div class="person-card">
+              <div class="avatar" aria-hidden="true">BR</div>
+              <div>
+                <span class="person-role">Patron</span>
+                <h3 class="person-name">Mr. B. Ashok Reddy</h3>
+                <p class="person-desc">Director, Sanskrithi Group of Institutions, Puttaparthi</p>
+              </div>
+            </div>
+          </div>
+          </div>
+        </div>
+
+        <div class="team-section">
+          <div class="team-heading">
+            <span class="team-eyebrow">Conference Management</span>
+            <h2>Convener</h2>
+            <div class="rule"></div>
+          </div>
+          <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-5">
+            <div class="person-card">
+              <div class="avatar" aria-hidden="true">SH</div>
+              <div>
+                <span class="person-role">Convener</span>
+                <h3 class="person-name">Dr. S. Hemachandra</h3>
+                <p class="person-desc">Principal, Sanskrithi School of Engineering, Puttaparthi</p>
+              </div>
+            </div>
+          </div>
+          </div>
+        </div>
+
+        <div class="team-section">
+          <div class="team-heading">
+            <span class="team-eyebrow">Conference Management</span>
+            <h2>Co-Conveners</h2>
+            <div class="rule"></div>
+          </div>
+          <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-4">
+            <div class="person-card">
+              <div class="avatar" aria-hidden="true">SK</div>
+              <div>
+                <span class="person-role">Co-Convener</span>
+                <h3 class="person-name">Dr. S. Hari Krishnan</h3>
+                <p class="person-desc">Vice Principal</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="person-card">
+              <div class="avatar" aria-hidden="true">DN</div>
+              <div>
+                <span class="person-role">Co-Convener</span>
+                <h3 class="person-name">Prof. D. Nagaraju</h3>
+                <p class="person-desc">Dean Academics &amp; HOD – ECE</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="person-card">
+              <div class="avatar" aria-hidden="true">RN</div>
+              <div>
+                <span class="person-role">Co-Convener</span>
+                <h3 class="person-name">Prof. R. Nagaraju</h3>
+                <p class="person-desc">Director, CDC, SGI</p>
+              </div>
+            </div>
+          </div>
+          </div>
+        </div>
+
+        <div class="team-section">
+          <div class="team-heading">
+            <span class="team-eyebrow">Department Heads</span>
+            <h2>Organizing Committee</h2>
+            <div class="rule"></div>
+          </div>
+          <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-4">
+            <div class="person-card">
+              <div class="avatar" aria-hidden="true">KK</div>
+              <div>
+                <span class="person-role">Committee Member</span>
+                <h3 class="person-name">Dr. K. Vinod Kumar</h3>
+                <p class="person-desc">HOD – CSE</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="person-card">
+              <div class="avatar" aria-hidden="true">NR</div>
+              <div>
+                <span class="person-role">Committee Member</span>
+                <h3 class="person-name">Dr. Narisetti Srinivasa Rao</h3>
+                <p class="person-desc">HOD – EEE</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="person-card">
+              <div class="avatar" aria-hidden="true">CR</div>
+              <div>
+                <span class="person-role">Committee Member</span>
+                <h3 class="person-name">Dr. C. Anil Kumar Reddy</h3>
+                <p class="person-desc">HOD – MECH</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="person-card">
+              <div class="avatar" aria-hidden="true">BS</div>
+              <div>
+                <span class="person-role">Committee Member</span>
+                <h3 class="person-name">Dr. B. Sambasivaiah</h3>
+                <p class="person-desc">HOD – H&amp;S</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="person-card">
+              <div class="avatar" aria-hidden="true">JR</div>
+              <div>
+                <span class="person-role">Committee Member</span>
+                <h3 class="person-name">Dr. J. Surya Prakash Reddy</h3>
+                <p class="person-desc">HOD – CIVIL</p>
+              </div>
+            </div>
+          </div>
+          </div>
+        </div>
+
+        <div class="team-section mb-0">
+          <div class="team-heading">
+            <span class="team-eyebrow">Global &amp; National Experts</span>
+            <h2>Advisory Board</h2>
+            <div class="rule"></div>
+          </div>
+          <div class="board-panel">
+            <div class="board-head">
+              <h3><i class="bi bi-globe2"></i>International Members</h3>
+              <span class="board-count">25 Members</span>
+            </div>
+            <div class="board-body">
+              <div class="row g-3">
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">1</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Prof. P. V. Ramana</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>Mohan Babu University, Tirupati</p>
+                    <p class="member-name">Joy Iong-Zong Chen, Ph.D.</p>
+                    <p class="member-aff">Da-Yeh University, Taiwan</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-workspace fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">2</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Prof. V. Sumalatha</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>JNTUA, Ananthapuramu</p>
+                    <p class="member-name">Dr. Alex Khang</p>
+                    <p class="member-aff">Portfolio Manager of Emerging Technology Research Programs at GRITEx (Industry Expert, AI and Data Science Author &amp; Editor), Ho Chi Minh City, Vietnam</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-badge-fill fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">3</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. Tushar Kanti Bera</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>National Institute of Technology, Durgapur</p>
+                    <p class="member-name">Vinayakumar Ravi, Ph.D.</p>
+                    <p class="member-aff">Prince Mohammad Bin Fahd University, Khobar, Saudi Arabia</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-mortarboard-fill fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">4</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. K. Chandrasekaran</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>NIT Karnataka, Surathkal</p>
+                    <p class="member-name">Pinkovetskaia Iuliia, Ph.D.</p>
+                    <p class="member-aff">Ulyanovsk State University, Russia</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-fill-check fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">5</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. Annappa</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>NIT Karnataka, Surathkal</p>
+                    <p class="member-name">Lebedev Anton, Ph.D.</p>
+                    <p class="member-aff">N. P. Ogarev Mordovia State University, Russia</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-cpu-fill fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">6</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. Devender Gurjat</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>NIT Silchar</p>
+                    <p class="member-name">Bolshakov Alexander, Ph.D.</p>
+                    <p class="member-aff">Peter the Great St. Petersburg Polytechnic University, Russia</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-fill-gear fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">7</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. K. Jairam Naik</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>NIT Raipur</p>
+                    <p class="member-name">Veshneva Irina, Ph.D.</p>
+                    <p class="member-aff">Saratov State University, Russia</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-workspace fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">8</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. G. C. Nandi</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>IIIT Allahabad, Jhalwa, Uttar Pradesh</p>
+                    <p class="member-name">Skorobogatchenko Dmitry, Ph.D.</p>
+                    <p class="member-aff">Volgograd State Technical University, Russia</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-badge-fill fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">9</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. J. Girija</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>Bangalore Institute of Technology, Bangalore</p>
+                    <p class="member-name">Kizim Alexey, Ph.D.</p>
+                    <p class="member-aff">Volgograd State Technical University, Russia</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-mortarboard-fill fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">10</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. D. Ganesh Gopal</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>UIET, Chandigarh University, Mohali, Punjab</p>
+                    <p class="member-name">Kravets Alla, Ph.D.</p>
+                    <p class="member-aff">Volgograd State Technical University, Russia</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-fill-check fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">11</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. B. Balamurugan</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>Galgotias University, Greater Noida, Uttar Pradesh</p>
+                    <p class="member-name">Korobkin Dmitriy, Ph.D.</p>
+                    <p class="member-aff">Volgograd State Technical University, Russia</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-cpu-fill fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">12</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. Thirunavukkarasu K.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>Karnavati University, Uvarsad, Gandhinagar, Gujarat</p>
+                    <p class="member-name">Fomenkov Sergey, Ph.D.</p>
+                    <p class="member-aff">Volgograd State Technical University, Russia</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-fill-gear fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">13</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. Praveen Shukla</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>BBD University, Lucknow</p>
+                    <p class="member-name">Krishna Vedula</p>
+                    <p class="member-aff">Executive Director, Indo Universal Collaboration for Engineering Education (IUCEE); Dean Emeritus, University of Massachusetts Lowell</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-workspace fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">14</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. Deepak Garg</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>Bennett University, Greater Noida, Uttar Pradesh</p>
+                    <p class="member-name">Marjan Kuchaki Rafsanjan</p>
+                    <p class="member-aff">Shahid Bahonar University of Kerman, Kerman, Iran</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-badge-fill fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">15</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. Valli Kumari</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>Andhra University, Visakhapatnam</p>
+                    <p class="member-name">Siddharth S, Ph.D.</p>
+                    <p class="member-aff">University of Essex, UK</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-mortarboard-fill fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">16</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. S. Jyothi</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>SPMVV, Tirupati</p>
+                    <p class="member-name">Ashok R. Patel</p>
+                    <p class="member-aff">University of Massachusetts, USA</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-fill-check fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">17</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. Brojo Kishore Mishra</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>GIET University, Gunupur, Odisha</p>
+                    <p class="member-name">Dr. M. S. Mekala</p>
+                    <p class="member-aff">Yeungnam University, Gyeongsan, Korea</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-cpu-fill fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">18</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. G. S. Pradeep Ghantasala</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>Chitkara University, Punjab, India</p>
+                    <p class="member-name">Dr. T. V. Ramana</p>
+                    <p class="member-aff">Federal Technical &amp; Vocational Education and Training Institute (TVET), Addis Ababa 1000, Ethiopia</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-fill-gear fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">19</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. S. Viswanadha Raju</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>JNTUHCEJ, Jagtial, Karimnagar</p>
+                    <p class="member-name">Dr. Srinivas Nowduri</p>
+                    <p class="member-aff">Professor of CSI, Pueblo, Colorado, United States of America</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-workspace fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">20</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">P. Thiyagarajan, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>Central University of Tamil Nadu, Thiruvarur, Tamil Nadu</p>
+                    <p class="member-name">Dr. M. Madhusudhana Subramanyam</p>
+                    <p class="member-aff">King Khalid University, Kingdom of Saudi Arabia</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-badge-fill fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">21</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Dr. G. Madhavi</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>JNTU, Vizianagaram</p>
+                    <p class="member-name">Dr. Siva Ram Rajeyyagari</p>
+                    <p class="member-aff">Dean, IT &amp; E-Learning, Shaqra University, Shaqra</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-mortarboard-fill fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">22</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Manish Prateek, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>Swami Rama Himalayan University, Dehradun</p>
+                    <p class="member-name">Dr. Farook Hussain</p>
+                    <p class="member-aff">University of Technology Sydney, Australia</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-fill-check fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">23</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Gopal Chaudhary, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>Bharati Vidyapeeth College of Engineering, New Delhi</p>
+                    <p class="member-name">Shiva Kaleru</p>
+                    <p class="member-aff">Juniper Networks, USA</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-cpu-fill fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">24</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Deepika Koundal, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>University of Petroleum &amp; Energy Studies, Dehradun</p>
+                    <p class="member-name">Indra Riyanto, Ph.D.</p>
+                    <p class="member-aff">Universitas Budi Luhur, Indonesia</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-fill-gear fs-4"></i></div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">25</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Neha Sharma, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>Chandigarh University, Chandigarh</p>
+                    <p class="member-name">Nazori AZ, Ph.D.</p>
+                    <p class="member-aff">Universitas Budi Luhur, Indonesia</p>
                   </div>
                 </div>
               </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-3 bg-light rounded-3 border h-100 d-flex align-items-center border-start border-4 border-success">
-                  <div class="rounded-circle bg-success bg-opacity-10 text-success d-flex align-items-center justify-content-center me-3 flex-shrink-0" style="width: 44px; height: 44px;"><i class="bi bi-person-workspace fs-4"></i></div>
+              </div>
+            </div>
+          </div>
+          <div class="board-panel">
+            <div class="board-head">
+              <h3><i class="bi bi-geo-alt-fill"></i>National Members</h3>
+              <span class="board-count">26 Members</span>
+            </div>
+            <div class="board-body">
+              <div class="row g-3">
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">1</span>
                   <div>
-                    <h6 class="fw-bold text-dark mb-1">Suresh Merugu, Ph.D.</h6>
-                    <p class="text-muted small mb-0"><i class="bi bi-geo-alt-fill text-success me-1"></i>CMR College of Engineering &amp; Technology, Hyderabad</p>
+                    <p class="member-name">Prof. P. V. Ramana</p>
+                    <p class="member-aff">Mohan Babu University, Tirupati</p>
                   </div>
                 </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">2</span>
+                  <div>
+                    <p class="member-name">Prof. V. Sumalatha</p>
+                    <p class="member-aff">JNTUA, Ananthapuramu</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">3</span>
+                  <div>
+                    <p class="member-name">Dr. Tushar Kanti Bera</p>
+                    <p class="member-aff">National Institute of Technology, Durgapur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">4</span>
+                  <div>
+                    <p class="member-name">Dr. K. Chandrasekaran</p>
+                    <p class="member-aff">NIT Karnataka, Surathkal</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">5</span>
+                  <div>
+                    <p class="member-name">Dr. Annappa</p>
+                    <p class="member-aff">NIT Karnataka, Surathkal</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">6</span>
+                  <div>
+                    <p class="member-name">Dr. Devender Gurjat</p>
+                    <p class="member-aff">NIT Silchar</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">7</span>
+                  <div>
+                    <p class="member-name">Dr. K. Jairam Naik</p>
+                    <p class="member-aff">NIT Raipur</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">8</span>
+                  <div>
+                    <p class="member-name">Dr. G. C. Nandi</p>
+                    <p class="member-aff">IIIT Allahabad, Jhalwa, Uttar Pradesh</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">9</span>
+                  <div>
+                    <p class="member-name">Dr. J. Girija</p>
+                    <p class="member-aff">Bangalore Institute of Technology, Bangalore</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">10</span>
+                  <div>
+                    <p class="member-name">Dr. D. Ganesh Gopal</p>
+                    <p class="member-aff">UIET, Chandigarh University, Mohali, Punjab</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">11</span>
+                  <div>
+                    <p class="member-name">Dr. B. Balamurugan</p>
+                    <p class="member-aff">Galgotias University, Greater Noida, Uttar Pradesh</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">12</span>
+                  <div>
+                    <p class="member-name">Dr. Thirunavukkarasu K.</p>
+                    <p class="member-aff">Karnavati University, Uvarsad, Gandhinagar, Gujarat</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">13</span>
+                  <div>
+                    <p class="member-name">Dr. Praveen Shukla</p>
+                    <p class="member-aff">BBD University, Lucknow</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">14</span>
+                  <div>
+                    <p class="member-name">Dr. Deepak Garg</p>
+                    <p class="member-aff">Bennett University, Greater Noida, Uttar Pradesh</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">15</span>
+                  <div>
+                    <p class="member-name">Dr. Valli Kumari</p>
+                    <p class="member-aff">Andhra University, Visakhapatnam</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">16</span>
+                  <div>
+                    <p class="member-name">Dr. S. Jyothi</p>
+                    <p class="member-aff">SPMVV, Tirupati</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">17</span>
+                  <div>
+                    <p class="member-name">Dr. Brojo Kishore Mishra</p>
+                    <p class="member-aff">GIET University, Gunupur, Odisha</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">18</span>
+                  <div>
+                    <p class="member-name">Dr. G. S. Pradeep Ghantasala</p>
+                    <p class="member-aff">Chitkara University, Punjab, India</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">19</span>
+                  <div>
+                    <p class="member-name">Dr. S. Viswanadha Raju</p>
+                    <p class="member-aff">JNTUHCEJ, Jagtial, Karimnagar</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">20</span>
+                  <div>
+                    <p class="member-name">P. Thiyagarajan, Ph.D.</p>
+                    <p class="member-aff">Central University of Tamil Nadu, Thiruvarur, Tamil Nadu</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">21</span>
+                  <div>
+                    <p class="member-name">Dr. G. Madhavi</p>
+                    <p class="member-aff">JNTU, Vizianagaram</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">22</span>
+                  <div>
+                    <p class="member-name">Manish Prateek, Ph.D.</p>
+                    <p class="member-aff">Swami Rama Himalayan University, Dehradun</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">23</span>
+                  <div>
+                    <p class="member-name">Gopal Chaudhary, Ph.D.</p>
+                    <p class="member-aff">Bharati Vidyapeeth College of Engineering, New Delhi</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">24</span>
+                  <div>
+                    <p class="member-name">Deepika Koundal, Ph.D.</p>
+                    <p class="member-aff">University of Petroleum &amp; Energy Studies, Dehradun</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">25</span>
+                  <div>
+                    <p class="member-name">Neha Sharma, Ph.D.</p>
+                    <p class="member-aff">Chandigarh University, Chandigarh</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6 col-xl-4">
+                <div class="member">
+                  <span class="member-no">26</span>
+                  <div>
+                    <p class="member-name">Suresh Merugu, Ph.D.</p>
+                    <p class="member-aff">CMR College of Engineering &amp; Technology, Hyderabad</p>
+                  </div>
+                </div>
+              </div>
               </div>
             </div>
           </div>

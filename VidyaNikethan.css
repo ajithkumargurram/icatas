@@ -362,3 +362,21 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
     border-top: 1px solid rgba(255, 255, 255, 0.05);
     font-size: 0.9rem;
 }
+/* Header brand: SSE logo, title and partner logos scale down on small screens */
+.brand-group { gap: 0.5rem; min-width: 0; flex-shrink: 1; }
+.brand-logo-main { height: 55px; width: auto; flex-shrink: 0; }
+.brand-title { font-size: 1.5rem; margin: 0 0.5rem; white-space: nowrap; }
+.brand-logo-partner { height: 48px; width: auto; padding: 4px; object-fit: contain; flex-shrink: 0; }
+
+@media (max-width: 1199.98px) {
+    .brand-logo-main { height: 46px; }
+    .brand-title { font-size: 1.25rem; margin: 0 0.25rem; }
+    .brand-logo-partner { height: 40px; }
+}
+
+@media (max-width: 575.98px) {
+    .brand-group { gap: 0.35rem; }
+    .brand-logo-main { height: 34px; }
+    .brand-title { display: none; }
+    .brand-logo-partner { height: 30px; padding: 2px; }
+}
