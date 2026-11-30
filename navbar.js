@@ -13,6 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
               3rd ICATAS <span style="color: var(--color-gold);">2026</span>
             </span>
             <img src="./images/LEO.png" height="48" alt="Leosphere Logo" class="bg-white p-1 rounded-2 shadow-sm" style="max-height: 48px; object-fit: contain;" />
+            <img src="./images/upm.jpeg" height="48" alt="UPM Logo" class="bg-white p-1 rounded-2 shadow-sm ms-2" style="max-height: 48px; object-fit: contain;" />
           </a>
 
           <button
