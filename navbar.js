@@ -5,8 +5,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const activePage = headerContainer.getAttribute('data-active') || '';
     headerContainer.innerHTML = `
     <header class="sticky-top">
-      <nav class="navbar navbar-expand-lg navbar-dark navbar-glass py-2">
-        <div class="container-fluid px-3 px-md-4">
+      <nav class="navbar navbar-expand-xl navbar-dark navbar-glass py-2">
+        <div class="container-fluid px-3 px-xl-4">
           <a href="index.html" class="navbar-brand brand-group d-flex align-items-center me-2">
             <img src="./images/sse-logo-D5ZBduKC.svg" alt="SSE Logo" class="brand-logo-main" />
             <span class="brand-title text-white fw-bold">
@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
           </button>
 
           <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto align-items-center gap-1 py-2 py-lg-0">
+            <ul class="navbar-nav ms-auto align-items-center gap-1 py-2 py-xl-0">
               <li class="nav-item">
                 <a href="Institution.html" class="nav-link nav-link-custom ${activePage === 'about' ? 'active' : ''}">About SSE</a>
               </li>
