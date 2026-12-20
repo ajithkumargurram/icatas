@@ -112,10 +112,8 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
           <span>&copy; copyright <strong>3rd ICATAS 2026</strong>, All Rights Reserved</span>
           <div>
-            <span class="me-2">Developed By</span>
-            <a href="https://www.orcadehub.com/" target="_blank" rel="noopener noreferrer" class="fw-bold text-warning text-decoration-none">
-              <img src="./images/log.png" alt="orcade" height="30" class="me-1" /> ORCADEHUB
-            </a>
+            <span class="me-2">Designed By</span>
+            <span class="fw-bold text-warning">ASIAN CODERS</span>
           </div>
         </div>
       </div>
