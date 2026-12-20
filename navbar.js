@@ -111,9 +111,11 @@ document.addEventListener('DOMContentLoaded', () => {
       <div class="footer-bottom-bar text-center">
         <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
           <span>&copy; copyright <strong>3rd ICATAS 2026</strong>, All Rights Reserved</span>
-          <div>
+          <div class="d-flex align-items-center">
             <span class="me-2">Designed By</span>
-            <span class="fw-bold text-warning">ASIAN CODERS</span>
+            <a href="https://asiancoders.org/" target="_blank" rel="noopener noreferrer" class="d-inline-flex align-items-center">
+              <img src="./images/asiancoders-white.png" alt="Asian Coders" height="32" style="height: 32px; width: auto;" />
+            </a>
           </div>
         </div>
       </div>
