@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Special Sessions | SSE ICATAS 2026</title>
+    <title>Programme Schedule | SSE ICATAS 2026</title>
 
     <link rel="shortcut icon" type="image/svg+xml" href="./images/sse-logo-D5ZBduKC.svg" />
     <link
@@ -17,30 +17,286 @@
   </head>
   <body>
     <!-- Global Header Navbar Container -->
-    <div id="global-header" data-active="sessions"></div>
+    <div id="global-header" data-active="schedule"></div>
 
     <!-- Page Banner -->
     <section class="page-hero-banner text-center">
       <div class="container">
-        <h1 class="text-white">Special Sessions & Tracks</h1>
-        <p class="text-warning lead mb-0">Technical Tracks & Session Schedules for ICATAS 2026</p>
+        <h1 class="text-white">Programme Schedule</h1>
+        <p class="text-warning lead mb-0">28-29 December 2026 | In-Person & Online</p>
       </div>
     </section>
 
-    <!-- Main Content -->
+    <!-- Main Content (from the official 2-day programme schedule PDF) -->
     <section class="py-5">
-      <div class="container text-center">
-        <div class="card card-modern p-5 max-w-700 mx-auto card-accent-gold">
-          <div class="fs-1 text-warning mb-3"><i class="bi bi-calendar3"></i></div>
-          <h3 class="fw-bold text-dark mb-2">Special Session Schedule</h3>
-          <p class="text-secondary mb-4">
-            The detailed presentation schedule and session track allocations will be published following the paper acceptance notifications on 05th November 2026.
-          </p>
-          <div>
-            <a href="callforpapers.html" class="btn btn-cta-primary text-decoration-none me-2">View Call for Papers</a>
-            <a href="index.html" class="btn btn-outline-dark">Home Page</a>
+      <div class="container">
+        <!-- Two-day overview -->
+        <div class="row g-4 mb-4">
+          <div class="col-lg-6">
+            <div class="schedule-card h-100 mb-0">
+              <div class="schedule-card-head">
+                <h2 class="h4">Day 1: Monday, 28 December</h2>
+              </div>
+              <dl class="schedule-overview">
+                <div><dt>10:00 AM – 12:30 PM</dt><dd><a href="#inaugural">Inaugural Ceremony</a></dd></div>
+                <div><dt>12:30 – 2:00 PM</dt><dd>Lunch Break</dd></div>
+                <div><dt>2:00 – 5:00 PM</dt><dd>Technical Sessions (In-Person)<br /><a href="#papers">Paper Presentations</a> and <a href="#posters">Poster Presentations</a>, from 2:30 PM</dd></div>
+              </dl>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="schedule-card h-100 mb-0">
+              <div class="schedule-card-head">
+                <h2 class="h4">Day 2: Tuesday, 29 December</h2>
+              </div>
+              <dl class="schedule-overview">
+                <div><dt>10:00 AM – 1:00 PM</dt><dd>Technical Sessions (Online)<br /><a href="#online">Poster Presentations</a></dd></div>
+                <div><dt>1:00 – 2:30 PM</dt><dd>Lunch Break</dd></div>
+                <div><dt>2:30 – 3:30 PM</dt><dd>Valedictory Function</dd></div>
+              </dl>
+            </div>
           </div>
         </div>
+
+        <!-- Search + download -->
+        <div class="schedule-tools mb-5">
+          <div class="flex-grow-1">
+            <label for="schedule-search" class="fw-bold text-dark mb-1">Find your presentation</label>
+            <input type="search" id="schedule-search" class="form-control form-control-lg" placeholder="Name, title or ID, e.g. PP-42" autocomplete="off" />
+          </div>
+          <a href="./ICATAS_2026_Program_Schedule.pdf" download class="btn btn-cta-primary text-decoration-none">
+            <i class="bi bi-download me-2"></i>Download PDF
+          </a>
+        </div>
+        <p id="schedule-status" class="text-secondary" role="status"></p>
+
+        <section id="inaugural" class="schedule-section">
+          <h2>Inaugural Ceremony</h2>
+          <p class="text-secondary">28 December, 10:00 AM onwards</p>
+          <div class="schedule-card" data-session>
+            <table class="schedule-table">
+              <caption class="visually-hidden">Inaugural schedule</caption>
+              <thead><tr><th scope="col">Time</th><th scope="col">Programme</th></tr></thead>
+              <tbody>
+                <tr class="schedule-row"><td class="s-time">10:00 – 10:03 AM</td><td class="s-title"><strong>Inviting Guests onto the Dais</strong></td></tr>
+                <tr class="schedule-row"><td class="s-time">10:04 – 10:07 AM</td><td class="s-title"><strong>Lighting of the Lamp and Prayer Song</strong></td></tr>
+                <tr class="schedule-row"><td class="s-time">10:08 – 10:11 AM</td><td class="s-title"><strong>Reading the Profile of Dr. S. Hema Chandra</strong><span class="schedule-sub">Principal, Sanskrithi School of Engineering, and Editor, UPM Press Book and Special Issue of Pertanika Journal of Science &amp; Technology</span></td></tr>
+                <tr class="schedule-row"><td class="s-time">10:12 – 10:17 AM</td><td class="s-title"><strong>Welcome Note by the Convener, Dr. S. Hema Chandra</strong><span class="schedule-sub">Principal, Sanskrithi School of Engineering, and Editor, UPM Press Book and Special Issue of Pertanika Journal of Science &amp; Technology</span></td></tr>
+                <tr class="schedule-row"><td class="s-time">10:17 – 10:19 AM</td><td class="s-title"><strong>Profile Reading of Dr. K. Reddy Madhavi, Guest of Honour, followed by Felicitation</strong><span class="schedule-sub">MBU, and Editor, UPM Press Book and Special Issue of Pertanika Journal of Science &amp; Technology</span></td></tr>
+                <tr class="schedule-row"><td class="s-time">10:19 – 10:22 AM</td><td class="s-title"><strong>Conference Report by Dr. K. Reddy Madhavi</strong><span class="schedule-sub">MBU</span></td></tr>
+                <tr class="schedule-row"><td class="s-time">10:23 – 10:25 AM</td><td class="s-title"><strong>Profile Reading of Dr. I. Siva, Guest of Honour</strong><span class="schedule-sub">Dean R&amp;D, Mahendra College of Engineering, Tamil Nadu, and Editor, UPM Press Book and Special Issue of Pertanika Journal of Science &amp; Technology</span></td></tr>
+                <tr class="schedule-row"><td class="s-time">10:26 – 10:30 AM</td><td class="s-title"><strong>Address by Dr. I. Siva</strong><span class="schedule-sub">Dean R&amp;D, Mahendra College of Engineering</span></td></tr>
+                <tr class="schedule-row"><td class="s-time">10:31 – 10:34 AM</td><td class="s-title"><strong>Profile Reading of the Chief Guest (Academic Leader), Professor Ir. Ts. Is. Dr. Mohamed Thariq Hameed Sultan</strong><span class="schedule-sub">Professor, Department of Aerospace Engineering, and Chief Editor, Pertanika Journal of Science &amp; Technology, Universiti Putra Malaysia, Malaysia</span></td></tr>
+                <tr class="schedule-row"><td class="s-time">10:35 – 10:45 AM</td><td class="s-title"><strong>Inaugural Address by the Chief Guest (Academic Leader), Professor Ir. Ts. Is. Dr. Mohamed Thariq Hameed Sultan</strong></td></tr>
+                <tr class="schedule-row"><td class="s-time">10:46 – 10:49 AM</td><td class="s-title"><strong>Profile Reading of the Chief Guest &amp; Keynote Speaker (Industry Leader), Mr. Mohan Nellore, followed by Felicitation</strong><span class="schedule-sub">Director of Software Engineering, LinkedIn (formerly with Visa, Yahoo, eBay)</span></td></tr>
+                <tr class="schedule-row"><td class="s-time">10:50 AM – 12:00 PM</td><td class="s-title"><strong>Keynote Session by the Chief Guest &amp; Keynote Speaker (Industry Leader), Mr. Mohan Nellore</strong></td></tr>
+                <tr class="schedule-row"><td class="s-time">12:01 – 12:10 PM</td><td class="s-title"><strong>Release of the Souvenir of Pertanika Proceedings and Poster Proceedings</strong></td></tr>
+                <tr class="schedule-row"><td class="s-time">12:11 – 12:25 PM</td><td class="s-title"><strong>Recognition and Appreciation of SSE Researchers and Student Achievers</strong></td></tr>
+                <tr class="schedule-row"><td class="s-time">12:26 – 12:30 PM</td><td class="s-title"><strong>Vote of Thanks</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="papers" class="schedule-section">
+          <h2>Paper Presentations</h2>
+          <p class="text-secondary">28 December, 2:30 – 5:00 PM, in person</p>
+          <div class="schedule-card" data-session>
+            <div class="schedule-card-head">
+              <p><strong>Session Chair:</strong> Dr. K. Reddy Madhavi, Professor, Mohan Babu University</p>
+              <p><strong>Session Co-Chair:</strong> Dr. D. Nagaraju, Sanskrithi School of Engineering (Autonomous), Puttaparthi</p>
+            </div>
+            <table class="schedule-table">
+              <caption class="visually-hidden">Paper presentations</caption>
+              <thead><tr><th scope="col">Time</th><th scope="col">Paper ID</th><th scope="col">Title</th><th scope="col">Authors</th></tr></thead>
+              <tbody>
+                <tr class="schedule-row"><td class="s-time">2:30 – 2:45 PM</td><td class="s-id">ICATAS-12</td><td class="s-title">Reliable Communication using ML for IoT-Fog Computing Environment</td><td class="s-people">B Maria Joseph, Dr. K. K. Baseer</td></tr>
+                <tr class="schedule-row"><td class="s-time">2:45 – 3:00 PM</td><td class="s-id">ICATAS-13</td><td class="s-title">Multimodal Deep Learning Methodologies for Cardiovascular Disease Diagnosis: A Methodological Review of Clinical, Electrophysiological, and Imaging Integration</td><td class="s-people">Peddimeyana Suresh Kumar Yadav, Dr. Prathusha Perugu</td></tr>
+                <tr class="schedule-row"><td class="s-time">3:00 – 3:15 PM</td><td class="s-id">ICATAS-16</td><td class="s-title">Voice Biometrics for Secure User Authentication: A Gaussian Mixture Model-Based Approach</td><td class="s-people">Samatha J, Dr. C. Swapna, Dr. Naarisetti Srinivasa Rao, Himanshu Gawasane</td></tr>
+                <tr class="schedule-row"><td class="s-time">3:15 – 3:30 PM</td><td class="s-id">ICATAS-18</td><td class="s-title">Integrated Ensemble Meta-Learning Framework for Early Alzheimer’s Detection and Clinical Training</td><td class="s-people">Sangameshwar, Prof. Kamalapuram Khaja Baseer</td></tr>
+                <tr class="schedule-row"><td class="s-time">3:30 – 3:45 PM</td><td class="s-id">ICATAS-21</td><td class="s-title">MFFD-StressNet-Multimodal Facial Feature Fusion and Deep Learning for Robust Stress Detection in IT Professional</td><td class="s-people">V Annapurna, G Vannurswamy, Yalamanchili Arpitha, Kethineni Vinod Kumar</td></tr>
+                <tr class="schedule-row"><td class="s-time">3:45 – 4:00 PM</td><td class="s-id">ICATAS-28</td><td class="s-title">Edge Intelligence for UAV-Assisted Precision Agriculture: A Comprehensive Survey on YOLO, CNN, and Transformer-Based Plant Disease Detection Models</td><td class="s-people">M. Yuvaraj Naik, Ch. Prathima, Bhanu Prakash Velamala, Dr. A V Sriharsha, Dr. Kuraku Nirmala</td></tr>
+                <tr class="schedule-row"><td class="s-time">4:00 – 4:15 PM</td><td class="s-id">ICATAS-38</td><td class="s-title">Intelligent Graph Analytics for Anti-Money Laundering: Scalable Entity Resolution and Real-Time Financial Crime Detection</td><td class="s-people">Dr. M. Sudhakara, Lakshmi Srinivasarao Kothamasu, Dr. K. Reddy Madhavi, P R Rekhaa</td></tr>
+                <tr class="schedule-row"><td class="s-time">4:15 – 4:30 PM</td><td class="s-id">ICATAS-41</td><td class="s-title">Securing Intelligent Financial Analytics: Adaptive Data Poisoning Detection in Streaming Fraud Detection Pipelines</td><td class="s-people">Dr. Shaik Jaffar Hussain, Gowtham Reddy Kunduru, Dr. Posina Anusha, Sunanda Ramavath</td></tr>
+                <tr class="schedule-row"><td class="s-time">4:30 – 4:45 PM</td><td class="s-id">ICATAS-44</td><td class="s-title">Artificial Intelligence-Driven Weed Detection and Management in Precision Agriculture: A Comprehensive Survey of UAVs, Deep Learning, Remote Sensing, and Sustainable Smart Farming Technologies</td><td class="s-people">Shaik Mubeentaj, P. Dileep Kumar Reddy</td></tr>
+                <tr class="schedule-row"><td class="s-time">4:45 – 5:00 PM</td><td class="s-id">ICATAS-107</td><td class="s-title">Detection and Prevention of Man-in-the-Middle (MITM) Attacks</td><td class="s-people">V. Sai Kavya Sree, Y. Sonali, L. Sai Dileep</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="posters" class="schedule-section">
+          <h2>Poster Presentations</h2>
+          <p class="text-secondary">28 December, 2:30 – 5:00 PM, in person. All four sessions run at the same time.</p>
+          <div class="schedule-card" data-session>
+            <div class="schedule-card-head">
+              <h3>Poster Session 1</h3>
+              <p><strong>Session Chair:</strong> Dr. N. Srinivasa Rao, Sanskrithi School of Engineering, Puttaparthi</p>
+            </div>
+            <table class="schedule-table">
+              <caption class="visually-hidden">Posters chaired by Dr. N. Srinivasa Rao</caption>
+              <thead><tr><th scope="col">Poster ID</th><th scope="col">Title</th><th scope="col">Team</th></tr></thead>
+              <tbody>
+                <tr class="schedule-row"><td class="s-id">PP-02</td><td class="s-title">IoT-Enabled Smart RFID College Bus Attendance and Multi-Bus Route Analytics System</td><td class="s-people">C. Anil Kumar Reddy, A. Jagadeesh Naik, Uaday, Unish Khan, Sreenath, Azeemullaha</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-03</td><td class="s-title">Sustainable Soil Stabilization Using Micp Technology</td><td class="s-people">A. Nagalakshmi, C. Pooja, BV. Charitha, CH. Amnaah</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-04</td><td class="s-title">Dual-Mode Air-to-Water UAV with Foldable Arms and Waterproof Buoyant Design for Multi-Environment Operation</td><td class="s-people">C. Abhishek, P. Amarnath Reddy, S. Aswartha, G. Bhanu Prakash, C. Balaji, C. Anil Kumar Reddy</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-05</td><td class="s-title">Quantum Computing: Principles, Applications, Challenges and Future Scope</td><td class="s-people">D. Yukthi, D. Rakshitha, D.T. Manogna, B. Eqra Fathima, E. Bhargavi, K. Dharmendra</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-06</td><td class="s-title">Development of a Self-Aligning Cone-and-Pin Docking Latch for In-Flight UAV Battery Exchange</td><td class="s-people">R Navadeep Reddy, S Sameer, S Riyaz, B Ram Sharan, B Nagendra, G. Vasikerappa</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-07</td><td class="s-title">Sustainable Improvement of Geotechnical Properties of Expansive Clayey Soil Using Waste Eggshell Powder</td><td class="s-people">N. Uday Kiran, C. Varun Sai, P Yeshwanth, C. Ganesh</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-08</td><td class="s-title">Natural Fibres for Sustainable Engineering: Composition, Properties and Applications</td><td class="s-people">D. Pavani Bai, C. Pavithra, S. Prashanthibai</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-09</td><td class="s-title">Urban Ease AI: Health-Aware, Sustainable City Travel</td><td class="s-people">Chedipothu Chathurya</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-11</td><td class="s-title">Neuromorphic Computing: Principles, Applications, Challenges and Future Scope</td><td class="s-people">S. Deva Nandini, R. Bharathi, M. Saniya Tabassum, S. Misba Sadaf, S. Afisha Sona, P. Maruthi</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-12</td><td class="s-title">Mango Kernel Ash for Sustainable Soil Stabilization</td><td class="s-people">G. Navyasree, B. Manasa, M. Narmada, C. Pranitha</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-14</td><td class="s-title">Computational Thinking: A Structured Approach to Problem Solving</td><td class="s-people">Gangarapu Hima Varshini, Boya Harini, B N Shruthi</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-13</td><td class="s-title">2p Alert Creation for Sandalwood Deforestation</td><td class="s-people">Prabhath Sadguna*, Phanindra Reddy Dhanireddy</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-15</td><td class="s-title">6G Wireless Communication Technology</td><td class="s-people"><span class="text-muted">To be announced</span></td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-16</td><td class="s-title">AI-Driven Health-Aware and Uncertainty-Adaptive Multi-Objective Energy Management for PV Microgrids Using Hybrid Battery-Supercapacitor Storage</td><td class="s-people">Talamarla Sabeera Bhanu, Mallugari Pallavi</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="schedule-card" data-session>
+            <div class="schedule-card-head">
+              <h3>Poster Session 2</h3>
+              <p><strong>Session Chair:</strong> Ms. Ch. Prathima, Mohan Babu University, Tirupati</p>
+            </div>
+            <table class="schedule-table">
+              <caption class="visually-hidden">Posters chaired by Ms. Ch. Prathima</caption>
+              <thead><tr><th scope="col">Poster ID</th><th scope="col">Title</th><th scope="col">Team</th></tr></thead>
+              <tbody>
+                <tr class="schedule-row"><td class="s-id">PP-18</td><td class="s-title">AI-Based Power Line Fault Detection Using Drones</td><td class="s-people">S. K. Reshma, P. Lavanya, A. Anil Kumar, K. Harini</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-19</td><td class="s-title">Generative AI: Transforming Education, Healthcare and Industry</td><td class="s-people">V. Keerthana, B. Tejaswini, D. Haritha, C. Preethi, G. Sravani</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-20</td><td class="s-title">Thermal Power Plant: Harnessing Heat, Powering Tomorrow</td><td class="s-people">P. Roshini*, N. Hima Bindhu, P. Vishwa Vani</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-22</td><td class="s-title">Medhanetra: An AI-Driven Intelligent Energy Management System Using Occupancy Detection and Adaptive Electrical Load Control</td><td class="s-people">Pathan Mahammad Roshan, Talamarla Sabeera Bhanu, Pagala Immanuel Raju, Kattela Thulasi, Kondasani Dharani Reddy, Tharugu Swetha</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-23</td><td class="s-title">Smart Grid Technologies for Renewable Energy Integration: Opportunities, Challenges, and Future Scope</td><td class="s-people">Sivasankar, Charan Kumar, Tharun, Hari Obuleshu, Hema Sagar Reddy</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-25</td><td class="s-title">Self-healing Smart Grid: The Future of Intelligent Power Distribution</td><td class="s-people">Yeswini, U. Tejaswini, K. Gulshan Begum</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-26</td><td class="s-title">Wireless Power Transmission: Technologies, Principles and Applications</td><td class="s-people">M. Rajkumar, A. Pothaialah, Smd. Safwan, K R. Pradeep</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-27</td><td class="s-title">Phase Change Material Cooling of PV Panels with IoT Temperature Monitoring</td><td class="s-people">V. Suresh, A Ganesh Naik, P Sai Krishna, M. Madhu Babu, A Prashanth</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-28</td><td class="s-title">Wireless Electric Vehicle Charging for Sustainable Transportation</td><td class="s-people">Venkatesh, Rajesh, Raju, Mahammad Sharif</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-29</td><td class="s-title">Detection and Prevention of Man-in-the-Middle (MITM) Attacks</td><td class="s-people">V. Sai Kavya Sree, Y. Sonali</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-33</td><td class="s-title">Development of an Adaptive Multi-Zone Precision Agriculture System for Intelligent Water Management Using IoT</td><td class="s-people">M M Purvika, K Chaithra, B Lavanya, K Zeeshan, B Manohar Singh</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-34</td><td class="s-title">AI-Based Customer Feedback Analysis and Business Intelligence System for the Beauty Products Industry</td><td class="s-people">A. Hima Bindu, G. Rakshitha, A. Akshaya, A. Aravinda</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-36</td><td class="s-title">The Third Eye</td><td class="s-people">N. Mokshagna, M. Jaya Lakshmi, K. Prasanth, D. Anjali, K. Mythri</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-37</td><td class="s-title">Thermofair AI: Predictive Thermal Protection and Fair EV Charging</td><td class="s-people">Ganesh, Mahesh, Shakeer, Lokesh Naik</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-38</td><td class="s-title">DNA Bytes: Encoding, Preserving and Retrieving Digital Information Through Synthetic DNA</td><td class="s-people">Sindhu. B, T. Nethra, Y. Keerthi, R. Hari Chandana, S. Harshiya</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-40</td><td class="s-title">Smart Vehicle Accident Detection and Alert System Using ESP32 and IoT</td><td class="s-people">M. Sai Hemanth, M. Swayam Kumar, V. Jaisimha Kumar, V. Navaneeth</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-41</td><td class="s-title">AI Based Detection and Classification of Industrial Fires and Persistent Thermal Sources Using NASA FIRMS, OSM &amp; Satellite Data</td><td class="s-people">K Arjun Reddy, M Reddy Himesh, C Bhavya Tej</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-42</td><td class="s-title">Smart Safe-Route: An IoT-Based Darkness Detection and Risk Alert System</td><td class="s-people">B. Venkata Shivaiah, M. Harshitha, B. S. Sana Afia, M. Jhansi, M. Nikitha, Y. Abhirupa</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-43</td><td class="s-title">Adaptive Traffic Control System (TRAFFIC GUIDO)</td><td class="s-people">B. Venkata Shivaiah, H. Karthik, T. Vijaya Abhimanya, J. Nanda Kishore, O. Venkata Aravind</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-44</td><td class="s-title">Design and Simulation-Based Evaluation of a Dual-Axis Smart Solar Power Tree Using LDR Sensors and an ESP32 Controller for Intelligent Solar Energy Harvesting</td><td class="s-people">Kumar Reddy Chepati, Balaram Tallamapuram, Prem Kumar Suraboyina, Dasthagiramma Velthuru, Vamsi Buddagalla, Bilavanth Chintala</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="schedule-card" data-session>
+            <div class="schedule-card-head">
+              <h3>Poster Session 3</h3>
+              <p><strong>Session Chair:</strong> Dr. V. Annapurna, Sanskrithi School of Engineering, Puttaparthi</p>
+            </div>
+            <table class="schedule-table">
+              <caption class="visually-hidden">Posters chaired by Dr. V. Annapurna</caption>
+              <thead><tr><th scope="col">Poster ID</th><th scope="col">Title</th><th scope="col">Team</th></tr></thead>
+              <tbody>
+                <tr class="schedule-row"><td class="s-id">PP-47</td><td class="s-title">Smart Medicine Reminder System with Voice Alerts and Cup Lift Detection for Elderly Care</td><td class="s-people">A.G. Ramakrishna Reddy, R. Padmasri, S. Raahitya</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-49</td><td class="s-title">Edge AI for Low-Power Sensors: An Energy Efficient Approach to Intelligent IoT Systems</td><td class="s-people">P. Sreevidhya, M. Gagana Sree, K. Gowri Sree, C. Poojitha</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-50</td><td class="s-title">Green Electronics and Biodegradable Hardware</td><td class="s-people"><span class="text-muted">To be announced</span></td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-51</td><td class="s-title">AI Threat Investigation Agent: A Multi-Agent LLM and SLM Framework for Intelligent SOC Alert Investigation</td><td class="s-people">Ch. Prathima, Cherukuri Pujitha, Jayanthi Manoj, M. Dhanalakshmi Narayana, A. Lakshmipathi</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-52</td><td class="s-title">RESQGrid: An Intelligent IoT and GPS-Based Emergency Rescue Coordination System for Faster Disaster Response</td><td class="s-people">Shabina, Jahnavi, Bushra, Pranitha</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-53</td><td class="s-title">Magnetic Reed Switch Based Door Security Alarm System</td><td class="s-people">Malathi, Poojitha, Lakshmi Sai, Reddy</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-54</td><td class="s-title">Intelligent Patient Identification and Indoor Navigation Using Wearable Technology</td><td class="s-people">K. Nikitha Bai, P. Hansika Roy, J.V. Sujana, M. Mounika, M. Vaishnavi</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-55</td><td class="s-title">Design of an IoT-Based Smart Home Automation System Using ESP32</td><td class="s-people">R. Noor Mahammad, B. Sai Balaji, K. Joshna, B. Kalyani</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-56</td><td class="s-title">Floating Solar Power Plants: An Innovative Technology for Sustainable Energy</td><td class="s-people">G Mokshitha, Divyasree, Sameerabhanu, Niveditha, Mounika</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-57</td><td class="s-title">Satellite-Only, Multi-Task Spatiotemporal Deep Learning for Thunderstorm Severity Nowcasting Using GOES-16</td><td class="s-people">K. Reddy Madhavi, K. Chedhitha, G. Kedarnath, N. Uday, B. Balakrishna</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-58</td><td class="s-title">A Simple Watermark Checker for AI Text and Images with Robustness Testing</td><td class="s-people">P. Hari Krishna, P. Mahesh Babu, S. Vishnu Bhaskar Kumar, S.M. Abdul Khadar, S. Sadika</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-59</td><td class="s-title">AI-Driven Automated Tuning and Control of Silicon Spin Qubits for Scalable Quantum Computing</td><td class="s-people">Suchitra, Sravanthi, Shivani, Sree Vyshnavi, Raja Sree</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-60</td><td class="s-title">Security-Aware Log Data Reduction Using Template Mining and Anomaly Preservation</td><td class="s-people">H Sainath Reddy*, G Eshwar Charan, K Hemanth, M Jeevan Sai, M Purna Mahesh Babu</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-61</td><td class="s-title">Intelligent Container Security Assessment Using Automated Vulnerability Scanning and Risk Scoring</td><td class="s-people">Palla Umadevi, Thugu Sukumar Reddy, T Venu Sathvik Reddy, P Yashneel Kumar Nikkam</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="schedule-card" data-session>
+            <div class="schedule-card-head">
+              <h3>Poster Session 4</h3>
+              <p><strong>Session Chair:</strong> Dr. K. Vinod Kumar, Sanskrithi School of Engineering, Puttaparthi</p>
+            </div>
+            <table class="schedule-table">
+              <caption class="visually-hidden">Posters chaired by Dr. K. Vinod Kumar</caption>
+              <thead><tr><th scope="col">Poster ID</th><th scope="col">Title</th><th scope="col">Team</th></tr></thead>
+              <tbody>
+                <tr class="schedule-row"><td class="s-id">PP-62</td><td class="s-title">EEG-Based Pilot Fatigue Detection and Alert System Using a Brain–Computer Interface and Hybrid Machine Learning</td><td class="s-people">J. Bhuvana, J. Rajitha, K.S. Azra, J.S. Faiza, K. Vennela (Guide: B. Maheswar Reddy)</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-63</td><td class="s-title">From Carbon to Fuel: The Artificial Leaf Revolution</td><td class="s-people">V Harika, S Neha Fathima, Y Bhavani, T Bhagya Sree, Y Lahari</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-64</td><td class="s-title">Satellite-Only, Multi-Task Spatiotemporal Deep Learning for Thunderstorm Severity Nowcasting Using GOES-16</td><td class="s-people">K. Reddy Madhavi, K. Chedhitha, G. Kedarnath, N. Uday, B. Balakrishna</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-67</td><td class="s-title">When a City Starts Thinking – The Rise of Smart Cities</td><td class="s-people">N. Dharani, K. Padmavathi, G. Mounika, D. Sirisha, SB. Sreevani</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-69</td><td class="s-title">Edge Computing for Healthcare</td><td class="s-people">M Naresh, M Harsha Vardhan, L Rakesh Reddy, K Naveen Kumar, M Mallikarjuna, M Harish Kumar</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-70</td><td class="s-title">An Intelligent Team of Self-Learning Robots for Disaster Rescue and Emergency Response</td><td class="s-people">Kamuthi. Megha Sree, M. Pavithra, K. Chandana, K. S. Meghana, N. Lakshmi Poojitha</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-71</td><td class="s-title">Cloud Computing Infrastructure: Principles, Applications, Challenges and Future Scope</td><td class="s-people">Y. Sai Madhu Latha Reddy, Thalipineni Tejaswini, S. Rukhaya Banu, Vadde Ankitha, S. Naziya</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-72</td><td class="s-title">Conceptual Design of a GPS-Guided Fertilizer-Spraying Drone for Precision Agriculture</td><td class="s-people">S. Vinitha, R. Charanmai, S. Navya Sree, R. Lokeshwary, S. Taslemm</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-73</td><td class="s-title">Sustainable Society Education and Interdisciplinary Innovation</td><td class="s-people">B Vasanthi</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-76</td><td class="s-title">Bridging Educational Inequality: A Resource-Adaptive Framework for Inclusive Learning</td><td class="s-people">Chagaleti Madhulatha, Aluri Asha, Butra Akhila, Gummadam Nainitha, Besta Hemalatha</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-77</td><td class="s-title">Smart Battery Management System for Vehicles with Safety Monitoring and Emergency Alerts</td><td class="s-people">Reshma, Vignesh, Rama, Karthik</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-78</td><td class="s-title">Quantum AI for Next Gen EV Batteries (Solid State and Lithium Sulphur)</td><td class="s-people">Sreehitha, Sankar, Akhil, Esther, Sreevidya</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-82</td><td class="s-title">Solar Powered Smart Cities</td><td class="s-people">A Pavana Pranavi, M. Loushika, V. Swetha, K. Prashanth, P. Vineeth</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-83</td><td class="s-title">Crisis AI Sentinel: A Multimodal Deep Learning System for Real-Time Crisis Detection and Early Warning</td><td class="s-people">M. Sirish Kumar, T. Santhosh Reddy, K. Harini, G. Vanitha, V. Prashanth Reddy</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-89</td><td class="s-title">Electric Vehicle Designing</td><td class="s-people">Lohith</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-90</td><td class="s-title">GSM Based Home Automation Using Arduino</td><td class="s-people">Pavan Kumar</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="online" class="schedule-section">
+          <h2>Online Presentations</h2>
+          <p class="text-secondary">29 December, 10:00 AM – 1:00 PM, online. Both sessions run at the same time.</p>
+          <div class="schedule-card" data-session>
+            <div class="schedule-card-head">
+              <h3>Online Session 1</h3>
+              <p><strong>Session Chair:</strong> Dr. K. Vijaya Kishore, KSRM College of Engineering, Kadapa</p>
+            </div>
+            <table class="schedule-table">
+              <caption class="visually-hidden">Posters chaired by Dr. K. Vijaya Kishore</caption>
+              <thead><tr><th scope="col">Poster ID</th><th scope="col">Title</th><th scope="col">Team</th></tr></thead>
+              <tbody>
+                <tr class="schedule-row"><td class="s-id">PP-01</td><td class="s-title">ECET Helper: An AI-Assisted Web Platform for Accessible Diploma-to-Degree Engineering Preparation</td><td class="s-people">K. N. Sai Praneeth, P. Bhavya</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-10</td><td class="s-title">Path Finder: An AI-Powered Personalized Learning Navigator</td><td class="s-people">Ganji Subramanyam, Renuka</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-17A</td><td class="s-title">UniShield: Explainable Passive Network Security Monitoring</td><td class="s-people">P. Yogendra Prasad, K v Mohamed*, Thallapaka Dinesh Raghav, Gavvala Indu</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-21</td><td class="s-title">A Verified Citizen-to-Official Food Safety Grievance Platform with Dual-Ended Evidence Verification</td><td class="s-people">P. Varshika, G. Vishnuvardhan Reddy</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-24A</td><td class="s-title">Hybrid Quantum–Classical Benders Decomposition for Infrastructure Investment and Resource Allocation Using Machine-Learning Demand Forecasts</td><td class="s-people">Dr. K. Reddy Madhavi, Sanchi Bindu, Lopinti Naveen, Vanapalli Mohana Raju, Ponnuru Uday Sai</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-30A</td><td class="s-title">A Risk-Aware Privacy-Preserving Online Examination Framework Using Behavioral Anomaly Detection and Blockchain Technology</td><td class="s-people">P. Yogendra Prasad, Peram Mallikarjuna Reddy, Anapa Kalyan Chakravarthi*</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-31</td><td class="s-title">Voice-Controlled Robotic Car with Two-Threshold Obstacle Detection Using a Raspberry Pi 4–Arduino Uno Architecture</td><td class="s-people">M. PruthviNarayana, G. Sharan Bharadwaz, B. Ashok Kumar, N. Mohit Sancheti</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-32</td><td class="s-title">Smart Accident Detection and GPS Tracking System Using ESP32 and IoT</td><td class="s-people">Ch. Prathima, M. PruthviNarayan, G. SharanBharadwaz, B. Ashok Kumar, N. Mohit Sancheti</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-35</td><td class="s-title">SecureMailScope: Cryptographic Security Posture Assessment for Secure Email Communications</td><td class="s-people">P. Yogendra Prasad, Anapa Kalyan Chakravarthi, MD Waseem</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-39/4688</td><td class="s-title">MFG-TRA: A Mutation-Feedback-Guided Test Repair Agent for Enhanced Fault Detection in LLM-Based Unit Test Generation</td><td class="s-people">Dr. K. Reddy Madhavi*, Nagisetty Mahitha Varshini, Yeddula Sreekar, Maganti Raviteja</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-45</td><td class="s-title">AI-Driven Smart Road Integrity Assessment, Damage Mapping and Media Authenticity Verification System</td><td class="s-people">S. Abhilash, Salani Madhuri, Chennuru Harshitha, Bandaru Himaya Sree, B. R. Aravind Yadav</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-46</td><td class="s-title">Multimodal Cyberbullying Detection Using Toxic-BERT, Whisper, and EasyOCR</td><td class="s-people">S. Abhilash, B. V. K. Chakravarthi, Sk. Ashraf, R. Jyotheeswar, K. Anil Kumar</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-48</td><td class="s-title">Post-Quantum Secure Honeypot for Cyberattack Detection and Secure Log Protection</td><td class="s-people">Ch. Prathima*, Kandula Nithya Poojith, Ikonda Charitha Sree, N. Kowshik Venkat, M. Charan Kumar Reddy</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-51</td><td class="s-title">AI Threat Investigation Agent: A Multi-Agent LLM and SLM Framework for Intelligent SOC Alert Investigation</td><td class="s-people">Ch. Prathima, Cherukuri Pujitha, Jayanthi Manoj, M. Dhanalakshmi Narayana, A. Lakshmipathi</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-65</td><td class="s-title">Intelligent Hardware Trojan Detection Using Graph Neural Networks</td><td class="s-people">Bellamkonda Mokshith, Madichetty Bhavishya, Yaddannagari Prathyusha, Pasupuleti Yoga Vignesh Kumar, M John Basha</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="schedule-card" data-session>
+            <div class="schedule-card-head">
+              <h3>Online Session 2</h3>
+              <p><strong>Session Chair:</strong> Dr. K. Reddy Madhavi, Mohan Babu University, Tirupati</p>
+            </div>
+            <table class="schedule-table">
+              <caption class="visually-hidden">Posters chaired by Dr. K. Reddy Madhavi</caption>
+              <thead><tr><th scope="col">Poster ID</th><th scope="col">Title</th><th scope="col">Team</th></tr></thead>
+              <tbody>
+                <tr class="schedule-row"><td class="s-id">PP-66</td><td class="s-title">Implementation of a Web-Based Sign Language Recognition and Speech Conversion Studio for Alphabet Letters and Hand Signs</td><td class="s-people">Oguboina Namratha, K. Hemanth, Borigarla Pravallika, Kuddigana Venkat Bhalaji, C Siva Kumar</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-68</td><td class="s-title">Chronosynaptic Intelligence for Real-Time Cyber Threat Propagation Analysis</td><td class="s-people">Bellapukonda Tharangini, Kandirelli Venkat Yadhav, Dasai Sai Sathvik, Santha Meghana, MS. Chengamma Chitteti</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-74</td><td class="s-title">Explainable GATv2-Based Temporal Graph Learning for IoT Intrusion Detection</td><td class="s-people">Dr. V. Jyothsna, Yalamanchi Jahanavi, Padigineti Kavya, Sake Vinod Kumar, Ponugoti Ashok</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-75</td><td class="s-title">Breast Cancer Predictive Analytics Using Ensemble Machine Learning and Explainable AI</td><td class="s-people">Kasi Monika, Sompeta Pavan Kumar, Podilapu Praveen, Garbhapu Madhuri</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-79</td><td class="s-title">NexaGraph: A GraphSAGE-Based Framework for Binary DDoS Detection in Edge/Fog Environments</td><td class="s-people">V. Jyothsna, Parigi Mohammad Affan Khan, K R Sri Krishna Tulasi, Venkatesh Madhu, Kammari Mukesh Achari</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-80 SELF33</td><td class="s-title">Explainable Artificial Intelligence for 255k-Scale Credit Risk Evaluation and Loan Protection</td><td class="s-people">Balusu Reshma Sri, Nrusimha Sreekar Karri, Satyaveti Teja, Dara Dani Babu, Mr. Anzar Iqbal</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-81</td><td class="s-title">Quantum-Based Near-Duplicate Image Detection and Best Image Selection Using Orientation and Similarity</td><td class="s-people">Ch. Prathima, Shaik Sabeeha, Tallam Suhash, Makkala Varsha, Dusari Nithish</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-84</td><td class="s-title">AI-Enabled IoT-Based Smart Hybrid Solar Dryer with Intelligent Drying Prediction and Product Quality Monitoring</td><td class="s-people">Y. Mahendra, T. Sriman</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-85</td><td class="s-title">Explainable Ensemble Transformer–Graph Neural Network for Online Fraud Detection</td><td class="s-people">Dr. V. Jyothsna, Chebrolu Sai Charan, Gorantla Sreenath, Gudimetla Pranavi, Pari Teja</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-86</td><td class="s-title">AI-Powered Virtual Tourist Guide for Personalized Travel Planning Using Generative AI and Retrieval-Augmented Generation</td><td class="s-people">Dr. V. Jyothsna, K. Lakshmi Sreevalli, Yerramilli Nikhil, Cheekatipalli Phalguna Kumar, GM. Yashwanth Sai</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-87</td><td class="s-title">AI Enabled Smart Autonomous Waste Resource Recovery System</td><td class="s-people">T Chandan, Patan Mohammed Azam, Pujari Charan Teju, Mudavath Nanda Kishore Naik</td></tr>
+                <tr class="schedule-row"><td class="s-id">PP-88</td><td class="s-title">AI Based Deep Fake Voice and Video Detection Scams</td><td class="s-people">P. Yogendra Prasad, P. Anusha, E. Udaya Sri, S. Swathi, D. Harshitha</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
       </div>
     </section>
 
@@ -49,5 +305,32 @@
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/js/bootstrap.bundle.min.js"></script>
     <script src="./navbar.js"></script>
+    <script>
+      // Filters every schedule table by name, title or ID.
+      const search = document.getElementById('schedule-search');
+      const status = document.getElementById('schedule-status');
+      search.addEventListener('input', () => {
+        const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
+        let found = 0;
+        document.querySelectorAll('.schedule-section').forEach((section) => {
+          let inSection = 0;
+          section.querySelectorAll('[data-session]').forEach((card) => {
+            let inCard = 0;
+            card.querySelectorAll('.schedule-row').forEach((row) => {
+              const text = row.textContent.toLowerCase();
+              row.hidden = !words.every((w) => text.includes(w));
+              if (!row.hidden) inCard++;
+            });
+            card.hidden = inCard === 0;
+            inSection += inCard;
+          });
+          section.hidden = inSection === 0;
+          found += inSection;
+        });
+        status.textContent = !words.length ? ''
+          : found ? `${found} ${found === 1 ? 'match' : 'matches'}`
+          : 'No matches. Try a shorter name or just the ID number.';
+      });
+    </script>
   </body>
 </html>

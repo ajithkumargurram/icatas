@@ -49,10 +49,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 <a href="team.html" class="nav-link nav-link-custom ${activePage === 'team' ? 'active' : ''}">Conference Team</a>
               </li>
               <li class="nav-item">
-                <a href="dates.html" class="nav-link nav-link-custom ${activePage === 'dates' ? 'active' : ''}">Important Dates</a>
+                <a href="dates.html" class="nav-link nav-link-custom ${activePage === 'dates' ? 'active' : ''}">Dates</a>
               </li>
               <li class="nav-item">
-                <a href="keynotespeakers.html" class="nav-link nav-link-custom ${activePage === 'keynotespeakers' ? 'active' : ''}">Keynote Speakers</a>
+                <a href="sessions.html" class="nav-link nav-link-custom ${activePage === 'schedule' ? 'active' : ''}">Schedule</a>
+              </li>
+              <li class="nav-item">
+                <a href="keynotespeakers.html" class="nav-link nav-link-custom ${activePage === 'keynotespeakers' ? 'active' : ''}">Speakers</a>
               </li>
             </ul>
           </div>
@@ -95,6 +98,7 @@ document.addEventListener('DOMContentLoaded', () => {
               <li class="mb-2"><a href="registration.html">Registration Fees</a></li>
               <li class="mb-2"><a href="team.html">Conference Team</a></li>
               <li class="mb-2"><a href="dates.html">Important Dates</a></li>
+              <li class="mb-2"><a href="sessions.html">Programme Schedule</a></li>
               <li class="mb-2"><a href="keynotespeakers.html">Keynote Speakers</a></li>
             </ul>
           </div>
